@@ -5,6 +5,7 @@ selected:       true
 pub:            "Design, Automation and Test in Europe Conference (DATE)"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Accepted</span>'
 pub_date:       "2027"
+cover:          /assets/images/covers/wireendplace.png
 abstract: >-
   Generative macro placement guided by wirelength end-state flow matching.
 authors:

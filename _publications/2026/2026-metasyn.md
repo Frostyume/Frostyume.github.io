@@ -5,6 +5,7 @@ selected:       true
 pub:            "Design, Automation and Test in Europe Conference (DATE)"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Published</span>'
 pub_date:       "2026"
+cover:          /assets/images/covers/metasyn.png
 abstract: >-
   A MAML-based few-shot meta-reinforcement learning framework with multimodal circuit representations and Multi-PPO for adaptive logic synthesis across circuits without per-circuit retraining.
 authors:

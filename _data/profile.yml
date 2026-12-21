@@ -39,7 +39,7 @@ education:
 
 experience:
 - name: Alibaba Group (Taobao and Tmall Group)
-  dept: Researching LLM-based multi-agent workflows for autonomous scientific ideation, experiment planning, and iterative algorithm optimization.
+  dept: Researching self-evolving LLM agents and AI for AI workflows, focusing on autonomous research (auto-research), experiment planning, and iterative algorithm optimization.
   position: AI Algorithm Research Intern
   date: Oct. 2026 – Present
 - name: Huawei Noah's Ark Lab
@@ -48,11 +48,13 @@ experience:
   date: Mar. 2026 – Sep. 2026
 
 awards:
+- name: National Scholarship for Graduate Students
+  date: "2026"
 - name: National Embedded Chip & System Design Competition (FPGA Track), National Second Prize
   date: "2026"
 - name: Huawei ICT Competition (Ascend AI Track), Global First Prize & National Grand Prize
   date: "2024"
 - name: SJTU–Huawei AI Innovation Competition, Second Prize
   date: ""
-- name: SJTU Progress Scholarship & Category C Scholarship
+- name: SJTU University Scholarships
   date: ""

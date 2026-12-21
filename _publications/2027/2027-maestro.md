@@ -5,6 +5,7 @@ selected:       true
 pub:            "Asia and South Pacific Design Automation Conference (ASP-DAC)"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Accepted</span>'
 pub_date:       "2027"
+cover:          /assets/images/covers/maestro.png
 abstract: >-
   Difficulty-aware resource orchestration with candidate-specific test enhancement and cross-task repair memory for reliable, cost-efficient multi-agent RTL generation.
 authors:

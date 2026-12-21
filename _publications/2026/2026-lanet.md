@@ -5,6 +5,7 @@ selected:       true
 pub:            "IEEE Transactions on Neural Networks and Learning Systems (TNNLS)"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Published</span>'
 pub_date:       "2026"
+cover:          /assets/images/covers/lanet.png
 abstract: >-
   A lightweight real-time semantic segmentation network combining multiskip concat bottlenecks, pyramidal dual attention, and multiscale state space feature fusion (1.33M params, 130 FPS on RTX 3090).
 authors:
