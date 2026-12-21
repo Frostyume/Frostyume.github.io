@@ -1,0 +1,58 @@
+primary_name: "Shukai Liu"
+secondary_name: "刘书凯"
+navbar_name: "Shukai Liu"
+
+positions:
+- name: M.Eng. Candidate, Electronic Information
+- name: School of Automation and Intelligent Sensing
+- name: Shanghai Jiao Tong University (IWIN Center)
+
+email: "liushukai@sjtu.edu.cn"
+github: Frostyume
+
+short_bio_text_justify: false
+short_bio: >-
+  <p>
+    I am an M.Eng. candidate in Electronic Information at the School of Automation and Intelligent Sensing,
+    <a href="https://www.sjtu.edu.cn/" target="_blank">Shanghai Jiao Tong University</a>,
+    and a member of the <a href="https://iwin.sjtu.edu.cn/" target="_blank">IWIN Center</a>
+    (advised by Prof. Qimin Xu). I also received my B.Eng. in Automation from SJTU in 2025.
+  </p>
+  <p>
+    My research focuses on <strong>AI for EDA</strong> and <strong>LLM-based multi-agent systems</strong>,
+    including verifiable RTL code generation, reinforcement learning for logic synthesis and physical design,
+    and task-adaptive agentic workflows.
+  </p>
+
+portrait_url: /assets/images/photos/portrait.jpg
+portrait_caption: ""
+
+education:
+- name: Shanghai Jiao Tong University
+  dept: School of Automation and Intelligent Sensing
+  position: M.Eng. in Electronic Information
+  date: Sep. 2025 – Mar. 2028
+- name: Shanghai Jiao Tong University
+  dept: School of Automation and Intelligent Sensing
+  position: B.Eng. in Automation
+  date: Sep. 2021 – Jun. 2025
+
+experience:
+- name: Alibaba Group (Taobao and Tmall Group)
+  dept: Researching LLM-based multi-agent workflows for autonomous scientific ideation, experiment planning, and iterative algorithm optimization.
+  position: AI Algorithm Research Intern
+  date: Oct. 2026 – Present
+- name: Huawei Noah's Ark Lab
+  dept: Worked on AI for EDA and LLM-driven optimization agents, including agentic macro placement and physically aware technology mapping.
+  position: AI Algorithm Research Intern
+  date: Mar. 2026 – Sep. 2026
+
+awards:
+- name: National Embedded Chip & System Design Competition (FPGA Track), National Second Prize
+  date: "2026"
+- name: Huawei ICT Competition (Ascend AI Track), Global First Prize & National Grand Prize
+  date: "2024"
+- name: SJTU–Huawei AI Innovation Competition, Second Prize
+  date: ""
+- name: SJTU Progress Scholarship & Category C Scholarship
+  date: ""
