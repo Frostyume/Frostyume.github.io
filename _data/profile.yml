@@ -3,9 +3,8 @@ secondary_name: "刘书凯"
 navbar_name: "Shukai Liu"
 
 positions:
-- name: M.Eng. Candidate, Electronic Information
-- name: School of Automation and Intelligent Sensing
-- name: Shanghai Jiao Tong University (IWIN Center)
+- name: M.Eng. Candidate
+- name: IWIN Center, SJTU
 
 email: "liushukai@sjtu.edu.cn"
 github: Frostyume

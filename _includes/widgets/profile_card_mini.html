@@ -29,10 +29,10 @@
                     </div>
                 </div>
 
-                <div class="row small">
-                    <div class="col text-center">
+                <div class="row small text-muted mt-1 mb-2">
+                    <div class="col text-center" style="line-height: 1.55;">
                         {% for position in site.data.profile.positions %}
-                        {{ position.name }}<br/>
+                        <div>{{ position.name }}</div>
                         {% endfor %}
                     </div>
                 </div>
