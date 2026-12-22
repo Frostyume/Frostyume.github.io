@@ -15,12 +15,13 @@ short_bio: >-
     I am an M.Eng. candidate in Electronic Information at the School of Automation and Intelligent Sensing,
     <a href="https://www.sjtu.edu.cn/" target="_blank">Shanghai Jiao Tong University</a>,
     and a member of the <a href="https://iwin.sjtu.edu.cn/" target="_blank">IWIN Center</a>
-    (advised by Prof. Qimin Xu). I also received my B.Eng. in Automation from SJTU in 2025.
+    (advised by <a href="https://sais.sjtu.edu.cn/faculty/xuqimin/" target="_blank">Prof. Qimin Xu</a>).
+    I also received my B.Eng. in Automation from SJTU in 2025.
   </p>
   <p>
-    My research focuses on <strong>AI for EDA</strong> and <strong>LLM-based multi-agent systems</strong>,
-    including verifiable RTL code generation, reinforcement learning for logic synthesis and physical design,
-    and task-adaptive agentic workflows.
+    My research lies at the intersection of <strong>AI for EDA</strong> and <strong>self-evolving LLM agents</strong>,
+    with a focus on verifiable multi-agent RTL generation, learning-based logic synthesis and physical design,
+    and autonomous research workflows.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg

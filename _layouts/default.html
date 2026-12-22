@@ -4,7 +4,19 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>{{ page.title }} - {{ site.data.profile.navbar_name }}</title>
+    {% assign page_title = site.data.profile.navbar_name %}
+    {% if page.url != "/" %}
+        {% assign page_title = page.title | append: " | " | append: site.data.profile.navbar_name %}
+    {% endif %}
+    <title>{{ page_title }}</title>
+    <meta name="description" content="Shukai Liu — M.Eng. candidate at Shanghai Jiao Tong University (IWIN Center). Research at the intersection of AI for EDA and self-evolving LLM agents.">
+    <meta property="og:title" content="{{ page_title }}">
+    <meta property="og:description" content="Shukai Liu — M.Eng. candidate at Shanghai Jiao Tong University (IWIN Center). Research at the intersection of AI for EDA and self-evolving LLM agents.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="{{ '/assets/images/photos/portrait.jpg' | absolute_url }}">
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon-32x32.png' | relative_url }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css" integrity="sha512-P5MgMn1jBN01asBgU0z60Qk4QxiXo86+wlFahKrsQf37c9cro517WzVSPPV1tDKzhku2iJ2FVgL67wG03SGnNA==" crossorigin="anonymous" />
