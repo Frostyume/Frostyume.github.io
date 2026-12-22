@@ -19,9 +19,9 @@ short_bio: >-
     I also received my B.Eng. in Automation from SJTU in 2025.
   </p>
   <p>
-    My research lies at the intersection of <strong>AI for EDA</strong> and <strong>self-evolving LLM agents</strong>,
-    with a focus on verifiable multi-agent RTL generation, learning-based logic synthesis and physical design,
-    and autonomous research workflows.
+    I work on <strong>feedback-driven agents and learning-based policies</strong> for complex design and
+    optimization loops—centered on <strong>AI for EDA</strong> (from RTL to physical design) and extending
+    toward <strong>self-evolving LLM agents</strong> for autonomous research.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
