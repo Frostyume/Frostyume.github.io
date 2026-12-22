@@ -2,7 +2,7 @@ homepage:
   show_experience: true
   show_news: true
   show_selected_publications: true
-  num_news: 6
+  num_news: 7
 
 footer_text: >-
   &copy; 2026 Shukai Liu &middot; Built with <a href="https://github.com/luost26/academic-homepage" target="_blank">academic-homepage</a>

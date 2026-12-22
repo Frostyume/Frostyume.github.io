@@ -16,6 +16,7 @@ authors:
   - Cailian Chen
   - Xinping Guan
 links:
+  arXiv: https://arxiv.org/abs/2612.28436
   Code: https://github.com/IWIN-xCPS/RTLStrategist
   Results: https://github.com/IWIN-xCPS/RTLStrategist#main-results
 ---
