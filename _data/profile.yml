@@ -23,6 +23,9 @@ short_bio: >-
     optimization loops—centered on <strong>AI for EDA</strong> (from RTL to physical design) and extending
     toward <strong>self-evolving LLM agents</strong> for autonomous research.
   </p>
+  <p class="mb-0 mt-3 pl-3 text-muted" style="border-left: 2px solid #cbd5e1; font-style: italic;">
+    Strong AI + reliable verifiers is all you need.
+  </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
 portrait_caption: ""
